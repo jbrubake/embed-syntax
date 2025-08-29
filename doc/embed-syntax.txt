@@ -1,0 +1,23 @@
+*embed-syntax.txt* Apply different syntax highlighting to regions of a file
+
+Author:  Jeremy Brubaker <jbrubake@orionarts.io>
+License: Same terms as Vim itself (see |license|)
+
+Apply different syntax highlighting to regions of a file
+
+==============================
+
+EmbedSyntax({filetype}, {start}, {end}, [{group}])              *EmbedSyntax()*
+
+    Highlight a region between {start} and {end} using syntax highlighting
+    rules for {filetype}.
+
+    {start} and {end} will be higlighted using {group}. SpecialComment will be
+    used by default.
+
+    Note: EmbedSyntax is based on TextEnableCodeSnip
+    (https://vim.wikia.com/wiki/VimTip857)
+
+==============================
+vim:tw=78:ts=8:ft=help:norl:
+
